@@ -1,0 +1,40 @@
+
+body {
+    margin: 0px;
+}
+
+.header  {
+    background-color: #2B6777;
+    display: flex;
+    align-items: flex-start;
+    padding: 15px;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+}
+
+.title-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #C8D8E4;
+    gap: 24px;
+    padding: 24px;
+}
+
+.title-section h1 {
+    margin: 0px;
+}
+
+.title-section p {
+    width: 60%;
+    font-size: larger;
+    text-align: center;
+    margin: 0px;
+}
+
+.title-section img {
+    width: 70%;
+}
