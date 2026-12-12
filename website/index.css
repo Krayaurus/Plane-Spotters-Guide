@@ -38,3 +38,66 @@ body {
 .title-section img {
     width: 70%;
 }
+
+.airfield-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px 40px 20px;
+}
+.airfield-section .images-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.airfield-section .buttons-div {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    gap: 50px;
+}
+
+.airfield-section .buttons-div button{
+    width: 150px;
+    height: 40px;
+    border-radius: 25px;
+    background-color: #E2E2E2;
+    font-weight: 700;
+    font-size: 17px;
+    border-width: 2px;
+}
+
+
+.airfield-section img {
+    width: 40%;
+    border-radius: 25px;
+}
+
+.airfield-section h2, h6 {
+    margin: 0px;
+}
+
+.airfield-section h6 {
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.airfield-section h2{
+    font-size: 36px;
+}
+
+.raf-lakenheath {
+    background-color: #F2F2F2;
+}
+
+.raf-mildenhall {
+    background-color: #85ABA4;
+}
+
+.iwm-duxford {
+    background-color: #CCC7A7;
+}
+
