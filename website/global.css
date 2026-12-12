@@ -1,0 +1,9 @@
+@font-face {
+    font-family: outfit;
+    src: url(./Fonts/Outfit-Regular.ttf);
+}
+
+* {
+    font-family: outfit, sans-serif;
+    color: #1A434D;
+}
