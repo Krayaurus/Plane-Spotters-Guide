@@ -81,7 +81,7 @@ font-size: 18px;
     border-radius: 25px;
 }
 
-.regular-visitors-section {
+.regular-visitors-section, .return-button-section{
     background-color: #CCC7A7;
 }
 
@@ -99,4 +99,22 @@ font-size: 18px;
 
 .mythical {
     box-shadow: 0px 0px 20px 1px #ffc336;
+}
+
+.return-button-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px;
+}
+
+.return-button-section  button {
+    padding: 5px;
+    border-radius: 25px;
+    border-width: 1px;
+    font-size: larger;
+    font-weight: 700;
+    width: 120px;
+    background-color: #E2E2E2;
 }
