@@ -7,7 +7,7 @@
 
 .title-section > h1 {
     font-weight: 700;
-    font-size: 40px;
+    font-size: 60px;
 }
 
 .title-section, .based-aircraft-section {
@@ -20,6 +20,9 @@
     border-width: 0px 2px 2px 2px;
     align-self: flex-end;
     background-color: #CCC7A7;
+}
+.title-section h4{
+font-size: 18px;
 }
 
 .title-section h1 ,h4{
@@ -80,4 +83,20 @@
 
 .regular-visitors-section {
     background-color: #CCC7A7;
+}
+
+.common {
+    box-shadow: 0px 0px 20px 1px dimgray;
+}
+
+.rare {
+    box-shadow: 0px 0px 20px 1px  #52c8ff;
+}
+
+.ultra-rare {
+    box-shadow: 0px 0px 20px 1px purple;
+}
+
+.mythical {
+    box-shadow: 0px 0px 20px 1px #ffc336;
 }

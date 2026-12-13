@@ -29,6 +29,9 @@ body {
     background-color: #A2A2A2;
     display: flex;
     justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 4px;
 }
 .footer p {
     font-size: small;
