@@ -15,11 +15,13 @@
 }
 
 .title-section button {
-    width: 100px;
-    height: 30px;
+    width: 120px;
+    height: 36px;
     border-width: 0px 2px 2px 2px;
     align-self: flex-end;
     background-color: #CCC7A7;
+    font-size: 16px;
+    font-weight: 700;
 }
 .title-section h4{
 font-size: 18px;
@@ -45,7 +47,7 @@ font-size: 18px;
 
 .aircraft-section > h2 {
     font-weight: 700;
-    font-size: 36px;
+    font-size: 48px;
 }
 
 .aircraft {
@@ -61,7 +63,8 @@ font-size: 18px;
 
 .aircraft-header h5{
     font-weight: 700;
-    font-size: 20px;
+    font-size: 24px;
+    padding: 0px 8px 0px 8px;
     margin: 0px;
 
 }
@@ -69,11 +72,11 @@ font-size: 18px;
 .aircraft > .squadron-emblems {
     display: flex;
     justify-content: center;
-    gap: 10px;
+    gap: 26px;
 }
 
 .emblem {
-    width: 60px;
+    width: 80px;
 }
 
 .aircraft > img {

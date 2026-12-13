@@ -16,8 +16,17 @@
 .header  {
     background-color: #2B6777;
     display: flex;
-    align-items: flex-start;
-    padding: 15px;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 6px 130px 6px 30px;
+    gap:12px
+}
+
+.header p {
+    font-size: 36px;
+    font-weight: 700;
+    color: white;
+    margin: 0px;
 }
 
 

@@ -10,6 +10,7 @@
 
 .title-section h1 {
     margin: 0px;
+    font-size: 40px;
 }
 
 .title-section p {
@@ -29,6 +30,21 @@
     align-items: center;
     padding: 40px 20px 40px 20px;
 }
+
+.airfield-section > .airfield-name {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.airfield-section .emblem {
+    width: 80px;
+    
+}
+
+
 .airfield-section .images-div {
     width: 100%;
     display: flex;
@@ -55,7 +71,7 @@
 }
 
 
-.airfield-section img {
+.images-div > img {
     width: 40%;
     border-radius: 25px;
 }
@@ -66,7 +82,8 @@
 
 .airfield-section h6 {
     margin-bottom: 30px;
-    font-size: 14px;
+    font-size: 18px;
+    font-weight: 700;
 }
 
 .airfield-section h2{
